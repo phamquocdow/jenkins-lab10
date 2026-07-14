@@ -22,12 +22,12 @@ pipeline {
             }
         }
 
-        stage('Simulate Failure') {
-            steps {
-                echo 'Đang mô phỏng lỗi để kiểm tra post-actions...'
-                powershell 'exit 1'
-            }
-        }
+        // stage('Simulate Failure') {
+        //     steps {
+        //         echo 'Đang mô phỏng lỗi để kiểm tra post-actions...'
+        //         powershell 'exit 1'
+        //     }
+        // }
     }
 
     post {
